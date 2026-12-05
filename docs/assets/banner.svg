@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" width="1280" height="360" role="img" aria-label="词汇练习室 · IELTS Banner">
+  <defs>
+    <linearGradient id="bg-voc" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#223731"/>
+      <stop offset="55%" stop-color="#344F47"/>
+      <stop offset="100%" stop-color="#283F38"/>
+    </linearGradient>
+    <radialGradient id="glow-sage" cx="76%" cy="50%" r="44%">
+      <stop offset="0%" stop-color="#84A98C" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#84A98C" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1280" height="360" rx="20" fill="url(#bg-voc)"/>
+  <rect width="1280" height="360" rx="20" fill="url(#glow-sage)"/>
+  <rect x="1.5" y="1.5" width="1277" height="357" rx="19" fill="none" stroke="#476A5F" stroke-width="2"/>
+
+  <!-- Left Title Lockup -->
+  <g transform="translate(72, 58)">
+    <rect x="0" y="0" width="286" height="28" rx="14" fill="#1F322D" stroke="#628B7E"/>
+    <text x="143" y="19" text-anchor="middle" fill="#DCECE6" font-family="'JetBrains Mono', Consolas, monospace" font-size="12" font-weight="600" letter-spacing="0.8">7,978 ENTRIES · A–Z FULL INDEX</text>
+
+    <text x="0" y="92" fill="#F7F6F1" font-family="'Microsoft YaHei UI', 'PingFang SC', sans-serif" font-size="56" font-weight="800" letter-spacing="0.5">词汇练习室 · IELTS</text>
+    <text x="2" y="135" fill="#CFE2DB" font-family="'Segoe UI', 'Microsoft YaHei UI', sans-serif" font-size="20.5" font-weight="500">单文件轻量雅思词汇刷题网页 · 四种训练模式 · 智能间隔复习</text>
+
+    <!-- Spaced Repetition Pill Timeline -->
+    <g transform="translate(0, 174)">
+      <rect x="0" y="0" width="256" height="34" rx="8" fill="#1E312C" stroke="#5B8477"/>
+      <text x="128" y="22" text-anchor="middle" fill="#E8F3EF" font-family="'JetBrains Mono', Consolas, monospace" font-size="12.5" font-weight="600">SRS: 1d → 3d → 7d → 14d → 30d</text>
+
+      <rect x="268" y="0" width="194" height="34" rx="8" fill="#1E312C" stroke="#5B8477"/>
+      <text x="365" y="22" text-anchor="middle" fill="#F7F6F1" font-family="'Microsoft YaHei UI', sans-serif" font-size="13" font-weight="600">纯静态离线 PWA + 备份</text>
+    </g>
+  </g>
+
+  <!-- Right Stacked Ivory Flashcards -->
+  <g transform="translate(796, 46)">
+    <!-- Back Stacked Cards -->
+    <rect x="28" y="20" width="388" height="236" rx="16" fill="#D9D7CE" transform="rotate(3 220 138)"/>
+    <rect x="14" y="10" width="388" height="236" rx="16" fill="#EAE8DF" transform="rotate(1.5 208 128)"/>
+
+    <!-- Foreground Main Flashcard -->
+    <rect x="0" y="0" width="388" height="236" rx="16" fill="#F7F6F1" stroke="#D5D2C6" stroke-width="1.5"/>
+
+    <rect x="24" y="22" width="84" height="22" rx="11" fill="#344F47"/>
+    <text x="66" y="37" text-anchor="middle" fill="#F7F6F1" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5" font-weight="700">FLASHCARD</text>
+    <text x="364" y="37" text-anchor="end" fill="#6B7280" font-family="'JetBrains Mono', Consolas, monospace" font-size="11">A–Z · #0412</text>
+
+    <text x="24" y="92" fill="#1E2925" font-family="Georgia, serif" font-size="36" font-weight="700">perseverance</text>
+    <text x="24" y="122" fill="#526961" font-family="'Microsoft YaHei UI', sans-serif" font-size="16" font-weight="600">n. 毅力，坚持不懈；不屈不挠</text>
+
+    <line x1="24" y1="146" x2="364" y2="146" stroke="#E5E2D8" stroke-width="1"/>
+
+    <!-- Action Pills inside Card -->
+    <rect x="24" y="166" width="106" height="40" rx="10" fill="#FEE2E2" stroke="#FCA5A5"/>
+    <text x="77" y="191" text-anchor="middle" fill="#991B1B" font-family="'Microsoft YaHei UI', sans-serif" font-size="13" font-weight="700">再学一次</text>
+
+    <rect x="142" y="166" width="118" height="40" rx="10" fill="#344F47"/>
+    <text x="201" y="191" text-anchor="middle" fill="#F7F6F1" font-family="'Microsoft YaHei UI', sans-serif" font-size="13" font-weight="700">我认识 ✓</text>
+
+    <rect x="272" y="166" width="92" height="40" rx="10" fill="#ECEAE2" stroke="#D5D2C6"/>
+    <text x="318" y="191" text-anchor="middle" fill="#344F47" font-family="'Microsoft YaHei UI', sans-serif" font-size="12.5" font-weight="600">拼写 / 朗读</text>
+  </g>
+</svg>
